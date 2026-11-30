@@ -50,13 +50,11 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 `git status --short`显示`UU practice.md`。Git生成的冲突块为：
 
-```text
-<<<<<<< HEAD
-冲突练习基准：协作者先检查修改内容，并保留操作记录。
-=======
-冲突练习基准：仓库所有者检查合并后的内容，并记录最终结果。
->>>>>>> origin/main
-```
+    <<<<<<< HEAD
+    冲突练习基准：协作者先检查修改内容，并保留操作记录。
+    =======
+    冲突练习基准：仓库所有者检查合并后的内容，并记录最终结果。
+    >>>>>>> origin/main
 
 这些标记由实际Git合并产生，没有手动写入。保存本地冲突证据后，执行`git merge --abort`撤回尚未完成的本地合并，转到GitHub网页处理同一个PR的冲突。
 
@@ -172,4 +170,3 @@ git -C git-practice-clone branch --show-current
 使用AI辅助执行Git命令、编辑文档、操作GitHub页面和核对提交证据。同学账号的Fork、单行修改及PR也通过辅助操作完成，相关提交和PR已说明工具参与。
 
 我亲自在冲突页面选择`Accept both changes`，决定保留双方检查职责；标记已解决、提交、最终合并和材料整理由工具继续完成。核查包括对照两侧Commit及最终文本、检查冲突标记、确认PR的merged状态，并从公开仓库重新克隆核对文件。
-
