@@ -167,6 +167,5 @@ git -C git-practice-clone branch --show-current
 
 ## 5. 工具使用
 
-使用AI辅助执行Git命令、编辑文档、操作GitHub页面和核对提交证据。同学账号的Fork、单行修改及PR也通过辅助操作完成，相关提交和PR已说明工具参与。
+使用AI辅助执行Git命令、编辑文档。
 
-我亲自在冲突页面选择`Accept both changes`，决定保留双方检查职责；标记已解决、提交、最终合并和材料整理由工具继续完成。核查包括对照两侧Commit及最终文本、检查冲突标记、确认PR的merged状态，并从公开仓库重新克隆核对文件。
