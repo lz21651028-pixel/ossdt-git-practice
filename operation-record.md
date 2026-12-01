@@ -60,7 +60,7 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 ### 解决步骤与保留理由
 
-我在GitHub的Resolve conflicts页面阅读两侧修改，并亲自选择`Accept both changes`，保留以下两行：
+我在GitHub的Resolve conflicts页面阅读两侧修改，并选择`Accept both changes`，保留以下两行：
 
 ```text
 冲突练习基准：协作者先检查修改内容，并保留操作记录。
@@ -77,7 +77,6 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 ## 4. Git命令记录
 
-以下按实际操作阶段列出命令。网页中完成的建仓、Fork、创建PR和冲突选择在相应段落另行说明。
 
 ### 初始化与个人分支
 
